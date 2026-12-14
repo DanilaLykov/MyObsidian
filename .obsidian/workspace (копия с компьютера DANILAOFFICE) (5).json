@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "b4bcc8b9850eec13",
+    "type": "split",
+    "children": [
+      {
+        "id": "2fd97b548a58e2ce",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60b8b3d010aaaa5e",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "038cc9735efae738",
+    "type": "split",
+    "children": [
+      {
+        "id": "6b5c57c9bd07cf47",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4fed80c21c9ec927",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "21c17415c3961fe8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "2506d3786811e7be",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 442.5
+  },
+  "right": {
+    "id": "afabe2235dafeaa8",
+    "type": "split",
+    "children": [
+      {
+        "id": "c3614b0e2ecbdead",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "147b95e82a3a6164",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Без названия.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Без названия"
+            }
+          },
+          {
+            "id": "27944d52d3a193e7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Без названия.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Без названия"
+            }
+          },
+          {
+            "id": "23d9ff636c85681c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "14a8bc796d77e63b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "cd3855d498a9667a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Без названия.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Без названия"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "60b8b3d010aaaa5e",
+  "lastOpenFiles": [
+    "Без названия.md",
+    "ОРГСТРУКТУРА/Организационная структура.canvas",
+    "Неразобрано/Бонусы по зарплатам.md",
+    "Неразобрано/Забор на дачу (2).md",
+    "Неразобрано/Забор на дачу.md",
+    "ГРУЗОВИК.БИЗ/Продажа/ПРОДАЖА.md",
+    "АВИТО/Пример КП Авито разаботка+ведение.md",
+    "ОТДЕЛ ПРОДАЖ/Воронки сделок",
+    "ОТДЕЛ ПРОДАЖ/ALGUS Trucks/Баннер для продавцов спецтехники ALGUS Trucks.md",
+    "ОТДЕЛ ПРОДАЖ/Что можем предложить продавцу спецтехники.md",
+    "ОТДЕЛ ПРОДАЖ/ПРОДАЖИ Основные задачи.md",
+    "ГРУЗОВИК.БИЗ/Продажа/Грузовик.биз - перед началом продаж.md",
+    "ОРГСТРУКТУРА/ДОКУМЕНТООБОРОТ",
+    "Без названия"
+  ]
+}
